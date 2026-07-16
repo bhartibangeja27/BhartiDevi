@@ -10,10 +10,15 @@
 ### 🛠️ Skills
 
 **Languages:** JavaScript · Java · C++ · SQL
+
 **Frontend:** React.js · React Native · HTML · CSS · Material UI (MUI) · Chart.js
+
 **Backend:** Node.js · Express.js · REST APIs
+
 **Databases:** MongoDB · MySQL · Firebase
+
 **Design:** Figma (UI/UX Design, Interactive Prototyping)
+
 **Tools:** Git · GitHub · VS Code · MongoDB Atlas · Vite
 
 ---
